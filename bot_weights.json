@@ -1,0 +1,14 @@
+{
+  "Scalping": {
+    "smc_ict": 40,
+    "trend_momentum": 30,
+    "fib_vp": 20,
+    "session_macro_smt": 10
+  },
+  "Intraday": {
+    "smc_ict": 30,
+    "trend_momentum": 25,
+    "fib_vp": 25,
+    "session_macro_smt": 20
+  }
+}
